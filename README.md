@@ -14,8 +14,12 @@ The goal of this repository is to treat prompts like software artifacts:
 
 ## Repository Structure
 
-text ai-prompts/ │ ├── docs/ ├── finance/ ├── software-engineering/ ├── writing/ ├── research/ ├── templates/ ├── examples/ └── evaluations/ 
+```text 
 
+prompt-library/ 
+  │ 
+  └── finance/ 
+````
 ### Categories
 
 | Category | Description |
@@ -46,7 +50,18 @@ Every prompt in this repository should:
 
 Prompts may include metadata similar to:
 
-yaml --- title: Indian Equity Research version: 2.0 status: active tags:   - finance   - investing   - research requires:   - Web Search --- 
+```yaml
+---
+title: Indian Equity Research 
+version: 2.0 
+status: active 
+tags:   
+  - finance   
+  - investing   
+  - research requires:   
+  - Web Search 
+--- 
+```
 
 This helps track versions, capabilities, and dependencies.
 
@@ -58,7 +73,14 @@ Prompts are versioned rather than overwritten.
 
 Example:
 
-text finance/stocks/ ├── indian-equity-research-v1.md ├── indian-equity-research-v2.md └── indian-equity-research-v3.md 
+```text 
+finance/stocks/ 
+  ├── indian-equity-research-v1.md 
+  ├── indian-equity-research-v2.md
+  ├── indian-equity-research.changelog.md
+  ├── indian-equity-research-v2.example.md
+  └── indian-equity-research-v3.md 
+```
 
 The objective is to preserve historical iterations and learn from prompt evolution over time.
 
@@ -74,22 +96,6 @@ Many prompts include companion examples showing:
 - Notes and observations
 
 Examples help validate prompt quality and consistency across different models.
-
----
-
-## Evaluations
-
-The evaluations/ directory contains comparisons of prompt performance across different AI models.
-
-Example:
-
-text evaluations/ ├── chatgpt/ ├── claude/ ├── gemini/ └── perplexity/ 
-
-The purpose is to understand:
-
-- Which models perform best for specific domains.
-- Where prompts require refinement.
-- How output quality varies across providers.
 
 ---
 
